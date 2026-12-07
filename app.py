@@ -76,11 +76,11 @@ output_dir = 'storage/jsonl/'
 
 def check(username):
     reddit = praw.Reddit(
-        client_id='cENPvSaGI90lM---PzSAQA',
-        client_secret='S-nvvEqsAzhwKomQyMFChVui2O-Xzw',
-        user_agent='redditcptest',
+        client_id=reddit_client_id,
+        client_secret=reddit_client_secret,
+        user_agent=reddit_user_agent,
     )
-    try: 
+    try:
         redditor = reddit.redditor(username)
         id = redditor.id
         return False
